@@ -7,25 +7,25 @@ This really is yet another good benefit that's available from WP Blog Skyrocket.
 
 ***
 
-Why would you require it?***
+Why would you require it?
 
-https://www.youtube.com/watch?v=8YV3rru8Syw***
-
-http://www.dailymotion.com/video/x3h368t***
-
-https://vimeo.com/147995572***
-
-http://easyvsl20.com/wp-blog-rocket-review-huge-bonuses/***
-
-https://easyvsl20.wordpress.com/2015/12/08/wp-blog-rocket-review-demo/***
-
-https://connectleads.wordpress.com/2015/12/08/new-tool-for-wordpress-wp-blog-rocket/***
-
-https://easyvslsite.wordpress.com/2015/12/08/best-wordpress-plugin-2015/***
-
-http://connectleads-review.blogspot.com/2015/12/free-traffic-for-wordpress-2015.html***
-
-http://easyvsl-20-reviews.blogspot.com/2015/12/new-way-to-seo-wordpress-blog-2015.html***
+https://www.youtube.com/watch?v=8YV3rru8Syw
+***
+http://www.dailymotion.com/video/x3h368t
+***
+https://vimeo.com/147995572
+***
+http://easyvsl20.com/wp-blog-rocket-review-huge-bonuses/
+***
+https://easyvsl20.wordpress.com/2015/12/08/wp-blog-rocket-review-demo/
+***
+https://connectleads.wordpress.com/2015/12/08/new-tool-for-wordpress-wp-blog-rocket/
+***
+https://easyvslsite.wordpress.com/2015/12/08/best-wordpress-plugin-2015/
+***
+http://connectleads-review.blogspot.com/2015/12/free-traffic-for-wordpress-2015.html
+***
+http://easyvsl-20-reviews.blogspot.com/2015/12/new-way-to-seo-wordpress-blog-2015.html
 
 ***
 
